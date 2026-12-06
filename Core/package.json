@@ -1,0 +1,19 @@
+{
+  "name": "@estante-pop/core",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Regra de negócio do Estante Pop: entidades, objetos de valor, casos de uso e portas",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
