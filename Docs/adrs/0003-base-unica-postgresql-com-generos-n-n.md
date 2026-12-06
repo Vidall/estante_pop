@@ -6,10 +6,9 @@
 ## Contexto
 
 O material da disciplina propõe uma tabela `item_midia` com a coluna `genero`
-como texto. Queremos permitir que muitos usuários cadastrem muitos livros,
-filmes e séries, que um item tenha mais de um gênero e que seja possível
-filtrar por gênero. Também foi considerada a ideia de um banco de dados por
-gênero, ligados depois em uma base única.
+como texto. Queremos que muitos usuários possam cadastrar muitos livros, filmes
+e séries, que um item possa ter mais de um gênero e que seja possível filtrar
+por gênero.
 
 ## Decisão
 
@@ -24,11 +23,8 @@ O acesso é feito com Prisma. As restrições que o Prisma não expressa
 
 ## Alternativas consideradas
 
-- **Um banco por gênero:** um item com dois gêneros precisaria ser duplicado ou
-  referenciado entre bancos; não existe `JOIN` entre bancos; a busca global
-  precisaria consultar todos; cada gênero novo exigiria um banco novo.
-- **Coluna de texto ou array de gêneros:** sem integridade referencial e com
-  filtro por gênero ineficiente.
+- **Coluna de texto ou array de gêneros em `item_midia`:** sem integridade
+  referencial e com filtro por gênero ineficiente.
 
 ## Consequências
 
