@@ -6,3 +6,5 @@ export { Titulo } from './domain/value-objects/titulo';
 export { Sinopse } from './domain/value-objects/Sinopse'
 
 export { TITULO_MAX, AUTOR_DIRETOR_MIN, AUTOR_DIRETOR_MAX, SINOPSE_MAX } from './shared/limites';
+export { ROTULO_TIPO_MIDIA, TIPOS_MIDIA, isTipoMidia } from './shared/tipo-midia' 
+export type { TipoMidia } from './shared/tipo-midia'
