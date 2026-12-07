@@ -2,4 +2,5 @@
 export { DomainError } from './domain/errors/domain-error';
 export { CampoInvalidoError } from './domain/errors/campo-invalido.error';
 export { Titulo } from './domain/value-objects/titulo';
-export { TITULO_MAX } from './shared/limites';
+export { AutorDiretor } from './domain/value-objects/autor-diretor';
+export { TITULO_MAX, AUTOR_DIRETOR_MIN, AUTOR_DIRETOR_MAX } from './shared/limites';
