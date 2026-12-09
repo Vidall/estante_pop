@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { SINOPSE_MAX } from "../../shared/limites";
 import { CampoInvalidoError } from "../errors/campo-invalido.error";
-import { Sinopse } from "./Sinopse";
+import { Sinopse } from "./sinopse";
 
 describe('Sinopse', () => {
     it('cria uma sinopse válida', () => {
